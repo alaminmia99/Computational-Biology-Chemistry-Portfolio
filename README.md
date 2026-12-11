@@ -33,7 +33,7 @@ East West University, Bangladesh | 2024
 - Protein–ligand interaction analysis.
 - ADMET and drug-likeness evaluation.
 
-[View Bachelor's Thesis](./Bachelor-Thesis/Bachelor_Thesis.pdf)
+[View Bachelor's Thesis Abstract (PDF)](./Bachalor's_Thesis_Abstract.pdf)
 
 ## Research Interests
 
