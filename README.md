@@ -2,9 +2,9 @@
 
 ## About Me
 
-I am an MSc Pharmaceutical Sciences with Industrial Practice student at the University of Surrey, UK, holding a Bachelor of Pharmacy (Hons.) from East West University, Bangladesh.
+I am an MSc Pharmaceutical Sciences with Placement student at the University of Surrey, UK, holding a Bachelor of Pharmacy (Hons.) from East West University, Bangladesh.
 
-My research interests include computational drug discovery, medicinal chemistry, cancer pharmacology, machine learning and AI-driven drug repurposing.
+My research interests include computational biology, computational drug discovery, medicinal chemistry, cancer pharmacology, machine learning and AI-driven drug repurposing.
 
 ## 1. MSc Research
 
@@ -37,6 +37,7 @@ East West University, Bangladesh | 2024
 
 ## Research Interests
 
+- Computational biology
 - Computational medicinal chemistry
 - AI-driven drug discovery and repurposing
 - Machine learning and QSAR
@@ -46,5 +47,5 @@ East West University, Bangladesh | 2024
 ## Contact
 
 Md Al Amin Mia
-
+Email: mia.alamin1299@gmail.com
 LinkedIn: https://www.linkedin.com/in/alamin-saad99/
