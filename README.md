@@ -20,7 +20,7 @@ University of Surrey, UK | 2026
 
 **Tools:** Python, RDKit, ChEMBL, PDB, AutoDock Vina and Agentic AI.
 
-[View MSc Thesis](./MSc-Thesis/MSc_Thesis.pdf)
+[View MSc Thesis Abstract (PDF)](./MSc_Thesis_Abstract.pdf)
 
 ## 2. Undergraduate Research
 
