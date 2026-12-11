@@ -1,2 +1,50 @@
-# Computational-Biology-Chemistry-Portfolio
-Research portfolio showcasing computational drug discovery, molecular docking, machine learning-assisted QSAR, ADMET prediction, computational biology and medicinal chemistry
+# Computational Drug Discovery – Research Portfolio
+
+## About Me
+
+I am an MSc Pharmaceutical Sciences with Industrial Practice student at the University of Surrey, UK, holding a Bachelor of Pharmacy (Hons.) from East West University, Bangladesh.
+
+My research interests include computational drug discovery, medicinal chemistry, cancer pharmacology, machine learning and AI-driven drug repurposing.
+
+## 1. MSc Research
+
+**Integrating Molecular Docking and Machine Learning-Assisted QSAR for Predictive Modelling of Human DNA Topoisomerase I Inhibitors**
+
+University of Surrey, UK | 2026
+
+- Bioactivity data curation of 368 TOP1 inhibitors.
+- Molecular docking and molecular descriptor generation.
+- Machine learning-assisted QSAR modelling.
+- Comparative evaluation of docking-based, descriptor-based and hybrid models.
+- Model validation and explainable AI.
+
+**Tools:** Python, RDKit, ChEMBL, PDB, AutoDock Vina and Agentic AI.
+
+[View MSc Thesis](./MSc-Thesis/MSc_Thesis.pdf)
+
+## 2. Undergraduate Research
+
+**Natural β-Carboline Derivatives Targeting Oncogenic Pathways in NSCLC: A Molecular Dynamics and Molecular Docking Study**
+
+East West University, Bangladesh | 2024
+
+- Structure-based anticancer drug discovery.
+- Molecular docking and molecular dynamics.
+- Protein–ligand interaction analysis.
+- ADMET and drug-likeness evaluation.
+
+[View Bachelor's Thesis](./Bachelor-Thesis/Bachelor_Thesis.pdf)
+
+## Research Interests
+
+- Computational medicinal chemistry
+- AI-driven drug discovery and repurposing
+- Machine learning and QSAR
+- Cancer therapeutics
+- Molecular modelling
+
+## Contact
+
+Md Al Amin Mia
+
+LinkedIn: https://www.linkedin.com/in/alamin-saad99/
