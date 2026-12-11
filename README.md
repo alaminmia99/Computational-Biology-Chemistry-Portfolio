@@ -1,4 +1,4 @@
-# Computational Drug Discovery – Research Portfolio
+# Computational Biology & Chemistry – Research Portfolio
 
 ## About Me
 
